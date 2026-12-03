@@ -27,7 +27,7 @@ Un juego de cartas por turnos donde la estrategia, la gestión de energía y las
 
 ### Requisitos
 
-- [Godot Engine](https://godotengine.org/) (recomendado: última versión estable/4.4.1)
+- [Godot Engine](https://godotengine.org/) (recomendado: versión 4.4.1)
 - Git
 
 ### Pasos para probar el juego
@@ -116,7 +116,7 @@ Este proyecto está bajo la licencia [MIT](LICENSE).
 ## 👤 Autores
 
 Creado por [AaronPeva](https://github.com/AaronPeva)
-y [GodotColombia](https://github.com/GodotColombia).
+y [Conedasilva](https://github.com/conedasilva).
 
 ---
 
